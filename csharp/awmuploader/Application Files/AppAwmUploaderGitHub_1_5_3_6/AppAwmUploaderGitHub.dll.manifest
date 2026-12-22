@@ -1,0 +1,272 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<asmv1:assembly xsi:schemaLocation="urn:schemas-microsoft-com:asm.v1 assembly.adaptive.xsd" manifestVersion="1.0" xmlns:asmv1="urn:schemas-microsoft-com:asm.v1" xmlns="urn:schemas-microsoft-com:asm.v2" xmlns:asmv2="urn:schemas-microsoft-com:asm.v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:co.v1="urn:schemas-microsoft-com:clickonce.v1" xmlns:asmv3="urn:schemas-microsoft-com:asm.v3" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xmlns:co.v2="urn:schemas-microsoft-com:clickonce.v2">
+  <asmv1:assemblyIdentity name="AppAwmUploaderGitHub.exe" version="1.5.3.6" publicKeyToken="0f7fbc80face4cf6" language="neutral" processorArchitecture="msil" type="win32" />
+  <application />
+  <entryPoint>
+    <assemblyIdentity name="Launcher" version="8.0.0.0" language="neutral" processorArchitecture="msil" />
+    <commandLine file="Launcher.exe" parameters="" />
+  </entryPoint>
+  <trustInfo>
+    <security>
+      <applicationRequestMinimum>
+        <PermissionSet Unrestricted="true" ID="Custom" SameSite="site" />
+        <defaultAssemblyRequest permissionSetReference="Custom" />
+      </applicationRequestMinimum>
+      <requestedPrivileges xmlns="urn:schemas-microsoft-com:asm.v3">
+        <!--
+          UAC Manifest Options
+          If you want to change the Windows User Account Control level replace the
+          requestedExecutionLevel node with one of the following.
+
+        <requestedExecutionLevel  level="asInvoker" uiAccess="false" />
+        <requestedExecutionLevel  level="requireAdministrator" uiAccess="false" />
+        <requestedExecutionLevel  level="highestAvailable" uiAccess="false" />
+
+         If you want to utilize File and Registry Virtualization for backward
+         compatibility then delete the requestedExecutionLevel node.
+    -->
+        <requestedExecutionLevel level="asInvoker" uiAccess="false" />
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+  <dependency>
+    <dependentOS>
+      <osVersionInfo>
+        <os majorVersion="5" minorVersion="1" buildNumber="2600" servicePackMajor="0" />
+      </osVersionInfo>
+    </dependentOS>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="preRequisite" allowDelayedBinding="true">
+      <assemblyIdentity name="Microsoft.Windows.CommonLanguageRuntime" version="4.0.30319.0" />
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Launcher.exe" size="17904">
+      <assemblyIdentity name="Launcher" version="8.0.0.0" language="neutral" processorArchitecture="msil" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+        <dsig:DigestValue>U4c4l+wWRORYyo1u8lq50egzt1dGDGJ/BR7ecYlPU2M=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <file name="AppAwmUploaderGitHub.deps.json" size="18858">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>bRvItNtl7+wW+1DJLqndzSv6Ft1VstWzPRYSfoLK5yc=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="AppAwmUploaderGitHub.dll" size="17392">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>U12VRc3h/VEDJe4JfIEIdfuxmN8L4uU1xSZY7zhNoLg=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="AppAwmUploaderGitHub.exe" size="152560">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>nhuCGp1VxVL5Qs8ONWNVWfX/7/aFYGpN9LNfh7iEjD4=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="AppAwmUploaderGitHub.runtimeconfig.json" size="515">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>ia0epcnCC2smZUfvJ8CuOEDKtWQtPCrt8GtwJiRWcd0=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="CafriMah.dll" size="51200">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>6SvemO8MPi5QL6XUbX0DGO5rR7UV4yQyCOn0ifUL1qU=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="CafriWpf.dll" size="71168">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>TMbB43hI+zaSaZeF2khPn7W34XwDKr1iIulc5HjXK0s=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="ControlzEx.dll" size="251456">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>Ps7ukELpDaSkMwB3KXePclFvdiWZ95IIOcdR4YCkfLA=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="de\MahApps.Metro.resources.dll" size="10240">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>X1LtfIUeXt/UYtB8mZ/JMtCp2QBTDa8Q0shOkEFofeI=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="DocumentFormat.OpenXml.dll" size="6353536">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>cuj24+NSfX5u4p8vkYLvGzmk3m2jVaMwE8CUDvsk2H4=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="DocumentFormat.OpenXml.Framework.dll" size="468096">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>W4wrnKGqcFOa8LgFTWSb0J/c5N7IErJjq1EbE3ichYk=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="DryIoc.dll" size="568832">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>sFWzMNgavVpnu3+/D9KvR7zEuoD5LBFum1pNkhVu0wA=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="FluentFTP.dll" size="519680">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>N4pZBmyNaSAtD878LOqhw3va7GsbZ5gIw1R/tlfAJIM=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="libAwmLauncherModel.dll" size="47616">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>UBiBq7e8+i1ukGfVNe5H9q3v0McKkDfCRJbv7BUTUBI=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="libAwmNet.dll" size="16384">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>zXTxzl2Ug2/173QLuuoj6AbJ0tqtdFMYzXofcLAq41A=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="libAwmUploaderMvvm.dll" size="48128">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>unDAggONMDkl6t3xvirEGO1R1T+XPIgjuMMwUT3NwDQ=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="libCafriNet.dll" size="97280">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>YKTw/WurFNybJZ0zRnCfb6rDiVrJ+ukRhyIXYxlUINo=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="MahApps.Metro.dll" size="3578368">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>B4nYCw97ufc9s3TkdvnTDc6EUz/R+I/b7u8mPr/7hvU=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Microsoft.Xaml.Behaviors.dll" size="145792">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>BJMEn+u0vnS99mmtf6dUlBwnVP4zQh4jCo8UyP0GyMQ=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Prism.dll" size="83456">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>l6xorTkP8y0i3f6HpOG/V8JooHoOsRPnDKZDgsgE8ts=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Prism.DryIoc.Wpf.dll" size="18944">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>mU/IbZFsyy0KRFjUwto5GRggCBJAqtez/rQ/Hs7YClY=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Prism.Wpf.dll" size="128512">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>uZidjHINc/QPccfVTznOTiF+XgWB/CzzEkOE05Hkkb4=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="runtimes\win\lib\net7.0\System.Management.dll" size="295568">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>p+JIw+byX0Zz4gBvp39KQyKjx0wmUtzDlReDKf63/yg=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="System.IO.Packaging.dll" size="142136">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>Et3Iv/J5+thWVRp0iU3FK4D6Q31dKzJyLnCuaJkhe3w=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="System.Management.dll" size="74384">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>9RXKXJRMMyq3Bv8KfC5T5m0NnYpmPpsmkbNRKe4iVZs=</dsig:DigestValue>
+    </hash>
+  </file>
+<publisherIdentity name="CN=hthwang, OU=SW-TEAM, O=Asicland, L=city, S=Suwon, C=KR" issuerKeyHash="3b96af073ea925c0ce5b4c8da1ecb397b8213aa7" /><Signature Id="StrongNameSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>PcZud7u3N8TYKLkiHwsYS1ujJM1ky+x1Nij0Ig69AMs=</DigestValue></Reference></SignedInfo><SignatureValue>f+ajJJi7al61HurbcvKegD2mDs7EDeHUX6MVMCn9NbgkK9BcwH7AGTbMvt6RF+hKgVsF8deAk1d0/OFVmZz2Y9LYL33BLT9r5Ry9CfdqLq0uNbFvt7n30IeAQQPLKDZW1d8FEDySP/JtTA3GCzfXu0tfMfmLY32/uCWo2ku2jj9VzjSSPObuZIdupWI+vskKhQKPQfaoNrBtWEnfDZ4aJKq3ZgbKutvenxaTVu/VOP3uuyjSWRnAgjRo0qRdri/bTarBuYX7C783/8CBkYo6NVzmT/O6h+wU7wmAG3LqcKM5ktk8ArPXFe9jRBQyUFj+RowvhFlb22jLXeDVz/kDvQ==</SignatureValue><KeyInfo Id="StrongNameKeyInfo"><KeyValue><RSAKeyValue><Modulus>4FEPd87RfiYDIdmc+funbWYRhgXAZgeAp3W69L20zzANjvynxUdCml5sWgU0+YT9djo7QREAjNy+mEFjDq+bSEjX+imvzey19zNUz7bDQqVg12aO0MW0W1lUMQjW32ybTwoJ0eUZDWPtJGE5KnrF4UVeaWlnzFL5T0Bv49/VlW6+zVj3X/VsfO0ZIT7eW2540jxNbjqQwA625XVwstMMNcSFn8yvaaJYd7WZB7PbxJl0qVWuf5vbdoZG5dU9cRz8eGl/LoEEYihMHHCY0P/5MgE6Tk1IZyqp0P9GiUdPK5EbZtOsQ/qq6I/ejuaJ6StvZk+WQ7C8FCy2bQljdx5ZIw==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><msrel:RelData xmlns:msrel="http://schemas.microsoft.com/windows/rel/2005/reldata"><r:license xmlns:r="urn:mpeg:mpeg21:2003:01-REL-R-NS" xmlns:as="http://schemas.microsoft.com/windows/pki/2005/Authenticode"><r:grant><as:ManifestInformation Hash="cb00bd0e22f4283675eccb64cd24a35b4b180b1f22b928d8c437b7bb776ec63d" Description="" Url=""><as:assemblyIdentity name="AppAwmUploaderGitHub.exe" version="1.5.3.6" publicKeyToken="0f7fbc80face4cf6" language="neutral" processorArchitecture="msil" type="win32" /></as:ManifestInformation><as:SignedBy /><as:AuthenticodePublisher><as:X509SubjectName>CN=hthwang, OU=SW-TEAM, O=Asicland, L=city, S=Suwon, C=KR</as:X509SubjectName></as:AuthenticodePublisher></r:grant><r:issuer><Signature Id="AuthenticodeSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>DE2gsvvjDLCnwDUaAF8ABvzWs6BmZpop0icBO7mciLk=</DigestValue></Reference></SignedInfo><SignatureValue>Ld06hJ5m7QcFtmXPdZTi/xGfiY8SJXdgunYb6WS3hBc2X4++gi/wcznad0pMDcMvm4sVXFFuxwJ+LvLDLjoZNqkK7FKil9KSxwBBZozgBcPx5mftLJkopUZw6eiSB4ODpdEzADLXC95zkLnetlqM3jWUiEtHJHpnGj1zEVBL7/hg07N8QYDgBe6u+YEls6Pz1Wpv0yZF7UDqfzGD52ZlJ3s+IONhtJ3DAWGb8s6M+INVKvS2ki+V38L2biA+a+ucLQM38bwTweHA9xFRbCNCjOEJmGJveWBXdaeSOfTRlZRHKt4pfWeZDOMGDBVJkB30k68KF3nHmr1wVO6/Gm3ORA==</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>4FEPd87RfiYDIdmc+funbWYRhgXAZgeAp3W69L20zzANjvynxUdCml5sWgU0+YT9djo7QREAjNy+mEFjDq+bSEjX+imvzey19zNUz7bDQqVg12aO0MW0W1lUMQjW32ybTwoJ0eUZDWPtJGE5KnrF4UVeaWlnzFL5T0Bv49/VlW6+zVj3X/VsfO0ZIT7eW2540jxNbjqQwA625XVwstMMNcSFn8yvaaJYd7WZB7PbxJl0qVWuf5vbdoZG5dU9cRz8eGl/LoEEYihMHHCY0P/5MgE6Tk1IZyqp0P9GiUdPK5EbZtOsQ/qq6I/ejuaJ6StvZk+WQ7C8FCy2bQljdx5ZIw==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIDTTCCAjUCFDT4IcDLHeSId2HiznbvOgsjGJaZMA0GCSqGSIb3DQEBCwUAMGMxCzAJBgNVBAYTAktSMQ4wDAYDVQQIDAVTdXdvbjENMAsGA1UEBwwEY2l0eTERMA8GA1UECgwIQXNpY2xhbmQxEDAOBgNVBAsMB1NXLVRFQU0xEDAOBgNVBAMMB2h0aHdhbmcwHhcNMjUwNjE2MDcwNjE1WhcNMzUwNjE0MDcwNjE1WjBjMQswCQYDVQQGEwJLUjEOMAwGA1UECAwFU3V3b24xDTALBgNVBAcMBGNpdHkxETAPBgNVBAoMCEFzaWNsYW5kMRAwDgYDVQQLDAdTVy1URUFNMRAwDgYDVQQDDAdodGh3YW5nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA4FEPd87RfiYDIdmc+funbWYRhgXAZgeAp3W69L20zzANjvynxUdCml5sWgU0+YT9djo7QREAjNy+mEFjDq+bSEjX+imvzey19zNUz7bDQqVg12aO0MW0W1lUMQjW32ybTwoJ0eUZDWPtJGE5KnrF4UVeaWlnzFL5T0Bv49/VlW6+zVj3X/VsfO0ZIT7eW2540jxNbjqQwA625XVwstMMNcSFn8yvaaJYd7WZB7PbxJl0qVWuf5vbdoZG5dU9cRz8eGl/LoEEYihMHHCY0P/5MgE6Tk1IZyqp0P9GiUdPK5EbZtOsQ/qq6I/ejuaJ6StvZk+WQ7C8FCy2bQljdx5ZIwIDAQABMA0GCSqGSIb3DQEBCwUAA4IBAQB0kuSeuL6lYNB35F9UFk0HwH/6C8RsVlnlaXgvDnfuO1PAltTwt4hWotkK3VHJIiQC4QKvQ1C7uj6GLHyHbRt6L6UTnNPDR5ctX+IefYwmVXtEbpyteV/Ivg7s+IdOihA7ABO5uqb/8QPDbHAuZz9siOQAxlN3gV/B1O4fuwi62pG/TDhY5K3WedKr6EH84v1swyaxYoqbWKN0D2xm6izrAgfnYy0oYvFlwJw81EP6H6oJY8DdOqTMayzeoH30r3X6wXJ60qNT1AdLGf4wkGKeARRjXPcCPj0GFudK6nFlFzYpmxloUaecZ/mryzIFbFj9eHiNV5MRvtuGRnJIdFJp</X509Certificate></X509Data></KeyInfo></Signature></r:issuer></r:license></msrel:RelData></KeyInfo></Signature></asmv1:assembly>
